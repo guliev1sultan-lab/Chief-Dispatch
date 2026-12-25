@@ -1,0 +1,334 @@
+NameId	name_en	kind	class	reason	file	department
+0b33b79a-ea69-47f4-b405-0e74cdfc5972	A Patient has attacked a Nurse	detainee	0	assault, no weapon [A1/SWAT0/hostage0]	Missions/56cf54e2-90ce-41a2-9612-e80be446678b.mission	police
+d5ca5a34-be3e-4f22-b62c-517fc4d80019	Aggressive drunk man	detainee	0	drunk [A1/SWAT0/hostage0]	Missions/e06a56d9-6582-4f81-95f0-a4b72566d19b.mission	police
+13907464-0655-4fb5-afb0-0f39f1f91cd4	Bar brawl	detainee	0	brawl [A2/SWAT0/hostage0]	Missions/3d1493f4-f83e-435f-b47b-ab45bad341dd.mission	mixed:medical+police
+cf6a07b3-cf1e-4fea-a137-2e744792a91b	Car carshed into fire hydrant	detainee	0	angry driver [A1/SWAT0/hostage0]	Missions/f87d7216-ebc8-4f54-b214-062df4d27b3b.mission	mixed:fire+police
+b6225ba1-c698-4d5d-9a7a-73fbde541b95	Drunk man damages property	detainee	0	drunk [A1/SWAT0/hostage0]	Missions/286a6fc6-0139-456f-818b-3164502814bb.mission	mixed:medical+police
+722d7ad4-78f0-42e4-a3ae-a177b7ea08c6	Drunk man goes on rampage	detainee	0	drunk [A2/SWAT0/hostage0]	Missions/ebf0aa21-e130-4f9a-a95a-c9dc8fa26d7e.mission	mixed:medical+police
+b8c82d02-c975-49a7-ba49-7612b8ce1404	Drunk man urinating on lamp post	detainee	0	drunk [A1/SWAT0/hostage0]	Missions/73355655-d1cb-44bb-957d-122c8603086b.mission	police
+aba81bd8-44fd-4808-8e5c-3024133ea76e	Drunk people riot at the station	detainee	0	drunk [A1/SWAT0/hostage0]	Missions/f2a1c458-19d9-462a-90bb-0ce693de81e7.mission	police
+0dbda5ca-3173-4324-b539-dabb80de77ee	Drunk person	detainee	0	drunk [A1/SWAT0/hostage0]	Missions/c4480d0f-b709-4598-9908-7ede923a41a6.mission	mixed:medical+police
+d6aeba8e-568f-47f2-9087-3494db0eee39	Exhibitionist	detainee	0	public indecency [A1/SWAT0/hostage0]	Missions/88a34c1d-597d-464e-b364-b37573a48ac9.mission	police
+acb3c811-def9-4b06-bbcc-6198a1f1fb72	Fender Bender	detainee	0	fight after minor accident [A2/SWAT0/hostage0]	Missions/3a90bb60-1792-45a3-8135-28dd35fd52b0.mission	mixed:medical+fire+police
+f4954427-e13c-4bd8-b29b-4ac96d425e9a	Homeless person in shop entrance	detainee	0	custody / aggressive person [A2/SWAT0/hostage0]	Missions/51bac241-21b3-4173-975d-bd5ae6a2be5e.mission	mixed:medical+police
+f65ceae5-ff9f-4f13-9263-045b905f0ec3	Illegal street flea market	detainee	0	no permit [A1/SWAT0/hostage0]	Missions/a9487583-0b2f-45d2-bded-92f9fc722f00.mission	police
+5eb95c50-af2f-4e09-a117-3d267c12187d	Intoxicated man goes on rampage	detainee	0	drunk [A2/SWAT0/hostage0]	Missions/9928fed4-7582-4c93-9e3a-c92b3a4e40a9.mission	police
+f336ae77-8cb6-4895-815b-0f138c8392b4	Intoxicated person	detainee	0	drunk [A1/SWAT0/hostage0]	Missions/cc3acff3-ec52-4bfb-9320-30965bf746d6.mission	mixed:medical+police
+e1d6817b-e42f-4968-ab03-18e6821b27cd	Kitchen fire	detainee	0	aggressive onlooker [A1/SWAT0/hostage0]	Missions/11f16113-62d0-4378-b5ed-2043e5fbc715.mission	mixed:medical+fire+police
+831b0ee7-4f80-4f54-8a2b-f49c356d847d	Lemonade Stand	detainee	0	no permit, petty [A2/SWAT0/hostage0]	Missions/0b433932-1abf-4925-a047-dd71b92b426f.mission	police
+f9d7cf9f-0287-4e78-a55f-4cbe50834c9b	Mass casualty incident after sports event	detainee	0	verbal abuse, hindering rescue [A1/SWAT0/hostage0]	Missions/762c8240-0ae3-4fc7-9880-c56efa391eed.mission	mixed:medical+police
+a0cf96f7-2632-4b23-b351-a5592bf3b07e	Missing Child during School Trip	detainee	0	intoxicated teacher [A1/SWAT0/hostage0]	Missions/b22a63f2-1ad5-4018-a0c2-edeb1e8849af.mission	police
+67b86ed2-9ccc-472a-ae0e-c70c860d0735	Neighbourhood dispute	detainee	0	dispute [A1/SWAT0/hostage0]	Missions/b760aca2-5a80-4053-8711-62fb046eaa90.mission	mixed:medical+police
+289cf738-fdc0-447d-8535-531b93208312	Noise complaint at construction site	detainee	0	youths, noise [A1/SWAT0/hostage0]	Missions/df6a824e-0552-401f-af58-3127f1d1f704.mission	mixed:fire+police
+3e6e850f-4fda-427c-9871-3da197754792	Noise disturbance caused by party music	detainee	0	noise [A1/SWAT0/hostage0]	Missions/aff75b7f-17da-47c1-b411-efa401685a80.mission	police
+6f8752f2-b70a-4904-af6f-f764c3bdb144	Opioid Overdose	detainee	0	crowd interfering with rescuers [A1/SWAT0/hostage0]	Missions/3f3a6c9f-a224-4d30-963e-41734ec129bb.mission	mixed:medical+police
+a85d651a-5f9e-420c-9d95-30e996203101	Person collapsed on the street	detainee	0	aggressive witness [A1/SWAT0/hostage0]	Missions/49d1be80-75b3-432e-8a93-3bcbbdc66b4d.mission	mixed:medical+police
+90507f3a-5888-4e85-b732-778347653736	Person injured by firecracker	detainee	0	threw a firecracker [A1/SWAT0/hostage0]	Missions/1f3a103d-7a7e-45a3-a141-62cae1dcc095.mission	mixed:medical+police
+28d18b2b-ae8a-4c82-b3eb-8f9c7024b008	Person locked in freezer room	detainee	0	aggressive business owner [A1/SWAT0/hostage0]	Missions/9d9464a4-3407-4b31-b191-a5d713170b79.mission	mixed:medical+fire+police
+d8863b3f-906a-4363-bb32-3300bc287ad7	Person on train tracks	detainee	0	trespasser resisting [A2/SWAT0/hostage0]	Missions/2731fcb3-1c0a-4c8d-9cd7-445a3d033b68.mission	mixed:medical+police
+b1de90da-8b97-4ff3-a6f8-7f0988a7627c	Person with circulatory collapse	detainee	0	disturber [A1/SWAT0/hostage0]	Missions/4fe35986-501e-44d0-88d7-25a6e701e7c9.mission	mixed:medical+police
+ba6d7ccf-2f55-476b-8b8e-3f3dafdf99d3	Personal accident on the tracks	detainee	0	onlooker obstructing [A1/SWAT0/hostage0]	Missions/bf5800c4-e677-4e56-87e5-39c1af03b50a.mission	mixed:medical+fire+police
+29ba93d9-c0c8-40b2-8f13-34cb8c1d92ef	Riot in the library	detainee	0	drunk troublemaker [A1/SWAT0/hostage0]	Missions/0bf9aba6-a6d5-400c-a897-0619af918a91.mission	police
+53391280-c873-4b47-9975-c9c863c08707	Rioter	detainee	0	drunk teenager knocking over bins [A1/SWAT0/hostage0]	Missions/084cca1a-a193-4546-8ee5-9404ffbca1e2.mission	police
+8ce069bf-3855-4f18-b7d2-a45dc6eaf5e3	Streaking Man	detainee	0	public indecency [A1/SWAT1/hostage0]	Missions/e943fa95-408d-4ed0-8f83-0971442aad67.mission	SWAT
+29b47adb-54db-4484-91d7-8c02a44fd35d	Street performer at intersection	detainee	0	street fight [A1/SWAT0/hostage0]	Missions/39fe744d-edbf-4536-8c99-9001aadc1445.mission	mixed:medical+police
+9ccb265c-6c9c-4c8f-b0aa-b2cf0c0d7e24	Suspected drunkenness	detainee	0	drunk [A1/SWAT0/hostage0]	Missions/8a0b9b40-b2c9-4569-b97a-eebd21f1ce8b.mission	police
+0017eeba-534c-4961-8b21-ab7ac99216f7	Tank sighted	detainee	0	film shoot without permit [A1/SWAT0/hostage0]	Missions/4416634a-bfd3-4bd0-b78a-2de1c2a797c9.mission	mixed:medical+fire+police(SWAT)
+4ddeeefa-e103-4d8b-b9f6-78e49cb775dd	Trespasser on the railway	detainee	0	trespassing [A1/SWAT0/hostage0]	Missions/39a1b8c0-aca7-4848-8af7-488c101eb500.mission	mixed:medical+police
+7e046cb3-f12b-41ec-b583-4dd1c6813726	Unwanted Person at Post Office	detainee	0	unwanted person [A1/SWAT0/hostage0]	Missions/81ced667-63c4-4d72-9378-9526932f7650.mission	mixed:medical+police
+382b3605-1efb-40e2-910f-64c4c512db00	Bicycle theft	detainee	1	theft [A1/SWAT0/hostage0]	Missions/e27c7488-d760-4ea7-b015-ea4e78c94c23.mission	mixed:fire+police
+8ca0a43b-f8b5-41db-a76c-8dfb929c488b	Birthday party gets out of hand	detainee	1	drunk rampage, one branch with arsonist [A3/SWAT0/hostage0]	Missions/a9605d09-bd87-4de9-b6c3-a466bd7248b1.mission	mixed:medical+fire+police
+8eb3a43e-610e-441b-8387-1c91b05bc84e	Burglary alarm	detainee	1	burglary [A3/SWAT0/hostage0]	Missions/1f93b91e-adfc-415c-9e52-255fc616fb81.mission	mixed:medical+fire+police
+03aa208c-bcc3-4a45-8a26-77e7cf5cafd5	Burglary in a residential building	detainee	1	burglary [A1/SWAT0/hostage0]	Missions/86fb72dd-fc76-4836-99a3-4f515936f342.mission	police
+c4650217-1ba2-4ff4-a60d-9d2a7e34b75a	Burglary in a shop	detainee	1	burglary [A1/SWAT0/hostage0]	Missions/9526f499-125b-41fb-b7b7-c76472b055bb.mission	police
+b50f850b-a8c7-463a-953f-b8cade66054d	Cable theft at charging station	detainee	1	theft [A1/SWAT0/hostage0]	Missions/55a48b1e-0f12-4153-b18c-06835f2b9e3d.mission	police
+74d34865-05a4-44bd-90ec-6f89022f2e92	Car without license plate	detainee	1	vehicle offence / suspected stolen car [A1/SWAT0/hostage0]	Missions/e5d66a82-1e22-497e-9774-34dab2fccebc.mission	police
+60d59b3e-ccaa-419f-a968-5ce9e287bfe9	Child hit by a car	detainee	1	driver caused accident [A1/SWAT0/hostage0]	Missions/bb98b6b8-a5a0-4797-a163-344638a35c37.mission	mixed:medical+police
+06582339-b16d-475c-b437-7c69af26a5ef	Child hit by car	detainee	1	driver trying to flee [A1/SWAT0/hostage0]	Missions/baf428b3-1d7e-431e-81c4-7ec792581ddb.mission	mixed:medical+police
+c13e3de8-c6cc-4db8-bef0-022c564dc9f8	Copper Thief	detainee	1	theft [A2/SWAT0/hostage0]	Missions/9bda4622-d6c4-4673-b4ca-b73d4f48f1f7.mission	police
+2ebdf1ed-4c46-4407-bd6c-3b085656d42b	Drug dealing	detainee	1	drugs [A2/SWAT0/hostage0]	Missions/cf3e7ebd-41e3-420d-9c99-26b5925f914e.mission	police
+8d2e50b5-eebf-4402-9429-2848d4ea64ac	Drunk people smash shop windows	detainee	1	vandalism [A1/SWAT1/hostage0]	Missions/f5d91aab-984e-4fb4-ab43-7c41998491f6.mission	mixed:medical+police(SWAT)
+f23e8caf-282f-426f-8768-c3404f3afcc7	Explosion at an illegal drug lab	detainee	1	drugs [A1/SWAT0/hostage0]	Missions/76cf730d-d299-4162-8c17-53d7f96f7473.mission	mixed:medical+fire+police
+dbe950f3-4ade-4d58-a6af-3b4998579fee	Illegal employment on construction sites	detainee	1	illegal employment [A1/SWAT0/hostage0]	Missions/193f80f7-cad4-43bc-b3ae-26dc9ae09a90.mission	police
+b929224f-2f93-4456-87b8-6859178043d7	Illegal street racing	detainee	1	illegal racing [A1/SWAT0/hostage0]	Missions/fe8dcfda-ad83-48e7-82d5-6d379f84e0b0.mission	police
+765a8bfb-568d-4f0a-84b2-71049426838f	Illegally parked vehicle	detainee	1	driver fleeing the scene [A5/SWAT0/hostage0]	Missions/80fea267-9cf4-4f17-b5f8-235305ca8d20.mission	mixed:medical+fire+police
+08b68b7f-eb20-4c30-8870-07167a0cfb4f	Missing toddler	detainee	1	child endangerment [A1/SWAT0/hostage0]	Missions/b1a7f5a1-9cd6-48cb-87fb-80d9e8b053e9.mission	police
+75fd9a7f-0314-4e0d-8218-c989b74945cf	Noise disturbance at cemetery	detainee	1	metal thieves (one SWAT branch) [A5/SWAT1/hostage0]	Missions/aeb22dae-6323-42da-bc0e-3b87ef752b81.mission	mixed:medical+police(SWAT)
+1ccd630b-48cb-4003-93eb-ab7323381d22	Person hit by train	detainee	1	perpetrator of the incident, unclear offence [A1/SWAT0/hostage0]	Missions/42038a87-b26b-4ffd-b409-2d5a2b120033.mission	mixed:medical+fire+police
+625992b1-21b8-44d0-83d6-c163b6883995	Pickpocketing	detainee	1	theft [A1/SWAT0/hostage0]	Missions/fda1ac04-5682-4711-912a-c098040d78ff.mission	police
+9564b51b-de5c-4693-bea3-b5b486177d8f	Shoplifting	detainee	1	theft [A1/SWAT0/hostage0]	Missions/f7ab6588-9fa1-4bc9-b1c8-38fa277a51dd.mission	police
+11cd452f-385f-47b7-856b-aa54f0a3af01	Stadium ban	detainee	1	arrest warrant / fireworks [A2/SWAT0/hostage0]	Missions/b2213fd8-5a4a-437c-9dba-96ba3216b7c4.mission	police
+40069c72-3a39-419f-b4c8-9a0aee673293	Stolen smartphone	detainee	1	theft [A1/SWAT0/hostage0]	Missions/5816f103-cf94-4b83-82b5-2aab8f4f8519.mission	police
+85d27c58-2c88-4e98-b0b3-423ab07e9d0b	Suspected car parts theft	detainee	1	theft [A2/SWAT0/hostage0]	Missions/e7d493d7-85e4-481a-a8db-6c2904ccc470.mission	mixed:medical+fire+police
+205c6aa8-4a1f-410b-b44c-eae8241d7849	Suspicious vehicle in the forest	detainee	1	suspect hiding, provisional arrest [A1/SWAT0/hostage0]	Missions/be982dcd-4ce5-4b9d-b94d-25cacad2f4f1.mission	mixed:medical+fire+police
+fd338b19-1f75-4e16-8ac0-8647d66aa26e	Theft (smartphone)	detainee	1	theft [A1/SWAT0/hostage0]	Missions/24c59f65-3cb3-497b-9b42-d9e319054c6b.mission	police
+544c93fd-1d96-42cb-bb23-7cf6a357b14d	Vandalism	detainee	1	vandalism [A1/SWAT0/hostage0]	Missions/bbc08bb2-0293-491e-9b9e-d8c3c2cfb0b8.mission	police
+62429a22-1596-4932-b573-fc4962ab1db5	Wanted Person Detained at Airport	detainee	1	wanted person, arrest warrant [A1/SWAT0/hostage0]	Missions/1e50a653-c540-4812-a58f-270c7059d339.mission	mixed:medical+police
+7d41cc6f-c624-4391-bf39-0d7d8c107342	ATM blown up	detainee	2	explosives [A1/SWAT0/hostage0]	Missions/5d9ed3ab-95be-40e1-a8b7-e75db4e7f636.mission	police
+c5d2ac89-f183-44e7-9e1c-6b5153ce9856	Altercation at a restaurant	detainee	2	hostage branch, SWAT only [A0/SWAT1/hostage1]	Missions/1a8d67e0-7dcc-46b0-a656-f56ca051c7da.mission	mixed:medical+police(SWAT)
+1a427cb9-a9db-4583-8663-9b1ea9732302	Apartment fire	detainee	2	arson [A1/SWAT0/hostage0]	Missions/c9edae50-7a8b-46d5-8226-8a4bf957d48f.mission	mixed:medical+fire+police
+037f0901-4eee-4ee0-820b-4e2b02d38f04	Armed person barricades himself in apartment	detainee	2	weapon, SWAT only [A0/SWAT2/hostage0]	Missions/c7fd35e8-23c4-4a08-82a5-1259ae0923d0.mission	SWAT
+f88e61cd-54f0-4315-909d-7ecddd84d813	Armed person in apartment	detainee	2	weapon, SWAT only [A0/SWAT2/hostage0]	Missions/571df2c5-9957-417f-a6cf-8e8ae1add750.mission	mixed:fire+police(SWAT)
+86f450e0-1203-4a52-8132-096046dd2deb	Arrest at the train station	detainee	2	identified criminal, SWAT [A1/SWAT1/hostage0]	Missions/d8236fd9-e9b6-46ce-9749-62d9269aebe6.mission	mixed:medical+police(SWAT)
+6607bdeb-c655-4a54-b540-7e2beed27036	Burglary in a residential building	detainee	2	burglary with hostage branch, SWAT [A1/SWAT1/hostage1]	Missions/3a73feff-6b9b-47c0-abb1-0e7fc0307980.mission	mixed:medical+police(SWAT)
+1d5ea672-bfaa-4eb6-85c8-3270accb485e	Car crashed into crowd	detainee	2	vehicle attack, SWAT only [A0/SWAT1/hostage0]	Missions/9bb1ddeb-cdcf-4c5d-b1a5-056cfd495b7d.mission	mixed:medical+fire+police(SWAT)
+73277f55-45e4-4b28-8720-81f93c940f97	Clan apartment raid	detainee	2	organised crime raid, SWAT only [A0/SWAT1/hostage0]	Missions/db23d274-d015-427b-bc2c-4db2d9d0fb05.mission	mixed:medical+police(SWAT)
+397251b8-b5cf-434e-8e23-7e9b724ce8c3	Dark web criminal arrest	detainee	2	SWAT only arrest [A0/SWAT2/hostage0]	Missions/d05cf0b0-98cf-4554-a10e-27c9f86b477a.mission	SWAT
+7d119563-b610-40b7-8a6e-08f958d49c86	Domestic violence	detainee	2	hostage branch, SWAT [A1/SWAT1/hostage1]	Missions/1f743521-791f-4fec-b1fe-a07857099be7.mission	mixed:medical+police(SWAT)
+82c89b62-3867-4edb-a97a-c04e81b14694	Domestic violence with estrangement	detainee	2	violent attacker, SWAT branch [A1/SWAT2/hostage0]	Missions/00e6f7ef-c8cb-4886-a1be-8fe5e70acfc9.mission	mixed:medical+police(SWAT)
+4dd97df2-a42d-46a7-bda1-c7a5bd605f1c	Extortionist located	detainee	2	extortion, SWAT only [A0/SWAT2/hostage0]	Missions/bab13c8e-93e2-4d5b-87bd-b4ea11da5715.mission	SWAT
+605c9b90-f8e9-49da-b3bf-97094992c7ca	Fire at exhibition hall	detainee	2	arson [A1/SWAT0/hostage0]	Missions/600e39eb-e7bb-4568-9488-5dfb102eb1a7.mission	mixed:medical+fire+police
+bd7ad637-ecf5-4f8d-ab9a-3188716f82e5	Hit against drug dealers	detainee	2	drug raid with SWAT [A1/SWAT1/hostage0]	Missions/5447c2d1-efb7-4eca-b8cf-ef284c028bf0.mission	mixed:medical+police(SWAT)
+09e15821-d461-42e1-beae-e9446d852d0e	Knife threat on the platform	detainee	2	weapon (knife), SWAT only [A0/SWAT2/hostage0]	Missions/05fda148-49dd-44aa-b44c-6a3c57dcd714.mission	mixed:medical+police(SWAT)
+01febbdd-7e3b-479b-b4e9-a631e6b5ac92	Major fire at lumber yard	detainee	2	arson (youths started the fire) [A2/SWAT0/hostage0]	Missions/40002c27-4a5e-4604-a329-b45d53db9bfb.mission	mixed:medical+fire+police
+97ef2c9d-5b6f-4b2f-9abe-21aa83ad9f92	Museum heist	detainee	2	heist, SWAT only [A0/SWAT1/hostage0]	Missions/4b1f6e26-2b23-49c6-bf69-a3b975b67ae7.mission	SWAT
+3571604f-70d6-416e-a512-c1608fade251	Person drowning	detainee	2	pushed the victim into water (attempted killing) [A1/SWAT0/hostage0]	Missions/924750ef-8c1c-4242-a102-cf9e7a411e9a.mission	mixed:medical+police
+c9efde67-82fe-4e19-ae7a-b8e8fa81ae0a	Person threatening lawyer	detainee	2	armed threat (perpetrator disarmed) [A2/SWAT0/hostage0]	Missions/535b60af-24cc-488a-b7c1-780771d55565.mission	police
+23105d38-ceb1-4b04-8ff0-6669f7da6e7d	Possible arson	detainee	2	arson [A1/SWAT0/hostage0]	Missions/ada877c6-bd09-4771-80c3-d855427d7f51.mission	mixed:medical+fire+police
+89146176-1d6d-419a-ac5b-01c8eb6989e2	Prison break	detainee	2	escaped prisoners, hostage [A0/SWAT1/hostage1]	Missions/c66fd64a-67db-4e60-ab32-b52739c76ade.mission	mixed:medical+fire+police(SWAT)
+700c67db-18ce-4d45-b475-b0f3a42d521c	Release of hazardous material at an industrial plant	detainee	2	suspect of hazmat release [A1/SWAT0/hostage0]	Missions/6a1d976b-0be0-4582-8f94-459db35ba4f7.mission	mixed:medical+fire+police
+46e5ff9b-1432-4077-a4b3-7f30662d07b3	Riot at town hall	detainee	2	riot, SWAT only [A0/SWAT4/hostage0]	Missions/592c5c80-b000-49c3-90f3-9745c1640303.mission	SWAT
+3f9c7a49-ba2f-4c8e-8b4a-96a2c0630240	Robbery at swimming pool	detainee	2	robbery [A1/SWAT0/hostage0]	Missions/0b036e1d-6a19-4cff-9f7a-ce8536d00512.mission	mixed:medical+police
+463806db-80b7-4833-a67e-39376a52b711	Shooting	detainee	2	shooting [A1/SWAT0/hostage0]	Missions/ccb75fc0-09b1-45e7-9e48-b9fde300985c.mission	mixed:medical+police
+02ee4558-c335-40dd-9d7e-c0d195bdd8b5	Silent alarm at bank	detainee	2	bank robbery, hostages [A1/SWAT2/hostage2]	Missions/6780c2c4-2bf2-4ce4-bf56-b6fdb386f98e.mission	mixed:medical+fire+police(SWAT)
+fd1bb6c5-5603-4824-ad57-7f0a8a8ddaa3	Smoke detector triggered	detainee	2	arson suspected [A2/SWAT0/hostage0]	Missions/5757a309-d723-4f4a-8750-3dbb3c648cbb.mission	mixed:medical+fire+police
+cb6d3149-7193-4ad1-ac3b-3827f6c32566	Smoke detector triggered	detainee	2	arson suspected [A1/SWAT0/hostage0]	Missions/dea93dee-e2c6-4c31-b2ba-d2ad3ade3ece.mission	mixed:medical+fire+police
+0f062b5b-ab0a-4a03-b0f8-b6f803a6c2b9	Supermarket robbed	detainee	2	robbery, hostage [A0/SWAT2/hostage1]	Missions/c811c169-8c0c-4b2b-b3b3-060a988a74ff.mission	mixed:medical+police(SWAT)
+a76ce556-50dd-47be-a4f0-db8e7afdef23	Suspicious person at school	detainee	2	gunman at school, hostage [A1/SWAT2/hostage1]	Missions/494d9c8c-71b8-4905-951b-99e80d2a47c4.mission	mixed:medical+fire+police(SWAT)
+70664a76-a411-4407-bd05-54d4467f2f3d	Threat at the casino	detainee	2	knife threat [A1/SWAT0/hostage0]	Missions/c1e1a615-cb20-4455-b787-2b0549d9a3db.mission	mixed:medical+police
+b18f33b2-978c-437a-ab7f-ad93dda245d1	Wanted criminal	detainee	2	wanted criminal, SWAT only [A0/SWAT1/hostage0]	Missions/65593b64-7fc2-4c88-99b9-ef5ae2bed8e7.mission	mixed:medical+police(SWAT)
+c5d2ac89-f183-44e7-9e1c-6b5153ce9856	Altercation at a restaurant	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/1a8d67e0-7dcc-46b0-a656-f56ca051c7da.mission	mixed:medical+police(SWAT)
+dd4079b4-4b5f-4df9-be15-d72672bc5385	Animal escape at the zoo	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/817fdc28-0fd6-43bc-85cd-b08431091574.mission	mixed:medical+fire+police
+1ee9725f-7ef9-4383-9785-d3fdd4fc20ac	Assistance	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/2f8dcd4e-ca0b-4f3a-8b6e-cf708a77aae9.mission	mixed:medical+police
+3ffe7b4c-e602-4539-a71f-32605b301ad7	Back pain	patient	0	has 'Injured person' task, but light by name: back pain	Missions/28479c00-c5c0-4b72-aed7-f81cfbdb3fd2.mission	medical
+13907464-0655-4fb5-afb0-0f39f1f91cd4	Bar brawl	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/3d1493f4-f83e-435f-b47b-ab45bad341dd.mission	mixed:medical+police
+8ca0a43b-f8b5-41db-a76c-8dfb929c488b	Birthday party gets out of hand	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/a9605d09-bd87-4de9-b6c3-a466bd7248b1.mission	mixed:medical+fire+police
+137ee122-d2f1-4d8f-b840-a6135a9ed301	Brawl at bus stop	patient	0	has 'Injured person' task, but light by name: brawl	Missions/e5eb856e-7cb3-43b4-a767-6db8587af8b4.mission	mixed:medical+police
+6c6553a3-4363-4fb0-a8a8-5aa250eac3e1	Burning truck	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/ab2ec2f9-4dc2-4de4-a5a4-ed9c2e13a8fa.mission	mixed:medical+fire
+74ae2e95-74e5-4b1d-8c5a-47f6929e11fa	Chimney fire	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/6b3a619e-bba5-475b-b673-485e4f16fdd3.mission	mixed:medical+fire
+9a4c0f52-29fc-4719-9d52-3d4705e5b8dd	Dementia patient missing	patient	0	hospital probability 0	Missions/5a42afbc-fedc-4231-96a6-957c1b112999.mission	mixed:medical+fire+police
+cecaf2a5-641c-48aa-95e8-a63341abbe75	Dispute	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/f0c53018-88b2-4a08-88e8-79145b56ae39.mission	mixed:medical+police
+79e48de4-16fa-42a2-b7bd-dc96c15c0e10	Dog bite	patient	0	has 'Injured person' task, but light by name: bite wound	Missions/04a3c259-2e8c-4a32-a000-78b4b7ccee52.mission	medical
+7d119563-b610-40b7-8a6e-08f958d49c86	Domestic violence	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/1f743521-791f-4fec-b1fe-a07857099be7.mission	mixed:medical+police(SWAT)
+b6225ba1-c698-4d5d-9a7a-73fbde541b95	Drunk man damages property	patient	0	has 'Injured person' task, but light by name: drunk	Missions/286a6fc6-0139-456f-818b-3164502814bb.mission	mixed:medical+police
+722d7ad4-78f0-42e4-a3ae-a177b7ea08c6	Drunk man goes on rampage	patient	0	has 'Injured person' task, but light by name: drunk	Missions/ebf0aa21-e130-4f9a-a95a-c9dc8fa26d7e.mission	mixed:medical+police
+b0fc1147-ec01-416e-a5dc-d52935d2753f	Drunk man on lamp post	patient	0	has 'Injured person' task, but light by name: drunk	Missions/dac1c0f5-a452-48f4-b0ed-621d71affe44.mission	mixed:medical+fire+police
+8d2e50b5-eebf-4402-9429-2848d4ea64ac	Drunk people smash shop windows	patient	0	has 'Injured person' task, but light by name: drunk	Missions/f5d91aab-984e-4fb4-ab43-7c41998491f6.mission	mixed:medical+police(SWAT)
+0dbda5ca-3173-4324-b539-dabb80de77ee	Drunk person	patient	0	has 'Injured person' task, but light by name: drunk	Missions/c4480d0f-b709-4598-9908-7ede923a41a6.mission	mixed:medical+police
+60aa80a9-0997-469c-bf16-100a07434d36	Fall during surfing lesson	patient	0	has 'Injured person' task, but light by name: sports injury	Missions/7211d669-5bb3-4bd0-a4c6-347b0a1ff0a2.mission	medical
+acb3c811-def9-4b06-bbcc-6198a1f1fb72	Fender Bender	patient	0	has 'Injured person' task, but light by name: minor accident	Missions/3a90bb60-1792-45a3-8135-28dd35fd52b0.mission	mixed:medical+fire+police
+7aece668-ea97-4059-923d-660fa86c06c2	Gas Explosion	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/cfa20835-a400-4396-be05-869adee40529.mission	mixed:medical+fire+police
+f4954427-e13c-4bd8-b29b-4ac96d425e9a	Homeless person in shop entrance	patient	0	has 'Injured person' task, but light by name: helpless person	Missions/51bac241-21b3-4173-975d-bd5ae6a2be5e.mission	mixed:medical+police
+e37f9bc9-2bed-482e-8c99-7faa0e1ffc82	House Fire	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/45e91beb-9255-413d-a8df-852c0d0e1f20.mission	mixed:medical+fire+police
+8d70cd9f-a5b2-42e1-87d0-24432913c680	Injury on lamp post	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/fc1259c9-7c90-4c9b-a131-af4248811612.mission	mixed:medical+fire
+c8280f6c-ac9b-4906-8f56-bec1481eecc0	Injury on the playground	patient	0	has 'Injured person' task, but light by name: playground injury	Missions/32e5ee4e-78bf-4e26-9c54-2c80732be6fb.mission	medical
+f336ae77-8cb6-4895-815b-0f138c8392b4	Intoxicated person	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/cc3acff3-ec52-4bfb-9320-30965bf746d6.mission	mixed:medical+police
+f284f3ea-86fd-40cc-8a12-9623d066740d	Knee injury	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/2f6fa449-028a-4a29-929d-eb4522b32cf2.mission	medical
+227d8c7c-5cc8-411b-89fa-4b3a827ae0e3	Medical emergency on a public bus	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/5f0c223b-e56e-4fbe-8406-fd9e45747931.mission	medical
+67b86ed2-9ccc-472a-ae0e-c70c860d0735	Neighbourhood dispute	patient	0	has 'Injured person' task, but light by name: dispute	Missions/b760aca2-5a80-4053-8711-62fb046eaa90.mission	mixed:medical+police
+e5028a9b-9a60-46be-89c1-c743c1d7d0ad	Noise Disturbance	patient	0	has 'Injured person' task, but light by name: noise call	Missions/76f51bc7-af93-4549-9436-3777be033c13.mission	mixed:medical+police
+8d50aef3-7620-4c3c-a1ad-a31803075485	Party crowd getting aggressive	patient	0	has 'Injured person' task, but light by name: brawl	Missions/f940c21d-9a4e-40fd-8397-34a15804540e.mission	mixed:medical+police
+90507f3a-5888-4e85-b732-778347653736	Person injured by firecracker	patient	0	has 'Injured person' task, but light by name: small burn	Missions/1f3a103d-7a7e-45a3-a141-62cae1dcc095.mission	mixed:medical+police
+5a156eca-2618-4fca-94c9-2decef3ce212	Person trapped in elevator	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/43bcce39-2107-4ff8-a886-45d58c228d73.mission	mixed:medical+fire
+3f9c7a49-ba2f-4c8e-8b4a-96a2c0630240	Robbery at swimming pool	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/0b036e1d-6a19-4cff-9f7a-ce8536d00512.mission	mixed:medical+police
+a84e6714-a1e0-4e42-80c3-2291fc849670	Runaway teenager	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/c6209b1a-249d-4f2a-9ef1-b1351ca569e3.mission	mixed:medical+police
+81e96485-bfe1-4a4b-806e-d95e23ff25f8	Skin burns in the kitchen	patient	0	has 'Injured person' task, but light by name: small burn	Missions/991bd989-7cd9-4451-9665-c308c2eddf42.mission	medical
+68a4348f-78d3-4d22-95e6-b009d34545d4	Sports injury	patient	0	has 'Injured person' task, but light by name: sports injury	Missions/d57de74e-3b31-4b19-b628-faf9ec096e57.mission	medical
+29b47adb-54db-4484-91d7-8c02a44fd35d	Street performer at intersection	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/39fe744d-edbf-4536-8c99-9001aadc1445.mission	mixed:medical+police
+dd788ca1-e126-49d4-8cc7-349241046220	Table fireworks	patient	0	has 'Injured person' task, but light by name: small burn	Missions/18ac99eb-0c7d-47a8-bccc-0f3bfb4b84fd.mission	mixed:medical+fire+police
+0017eeba-534c-4961-8b21-ab7ac99216f7	Tank sighted	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/4416634a-bfd3-4bd0-b78a-2de1c2a797c9.mission	mixed:medical+fire+police(SWAT)
+f3506270-c4cb-45b5-a91a-a5bd899a77d9	Teenager stuck in baby swing	patient	0	has 'Injured person' task, but light by name: stuck, not hurt badly	Missions/9f164a54-dd11-40b6-932f-8fc1853cf0d5.mission	mixed:medical+fire
+c9d862ab-4692-44ea-9f17-0a639504be32	Traffic light failure	patient	0	has 'Injured person' task, but light by name: minor	Missions/193702f0-a7b2-419d-9625-9ecf001d85ca.mission	mixed:medical+fire+police
+747ae68d-0eb2-4192-a5cb-dd136b386f55	Truck flat tire	patient	0	has 'Injured person' task, but light by name: minor	Missions/6c128016-bcfa-497d-9d1e-1dac544d5df2.mission	mixed:medical+fire+police
+7e046cb3-f12b-41ec-b583-4dd1c6813726	Unwanted Person at Post Office	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/81ced667-63c4-4d72-9378-9526932f7650.mission	mixed:medical+police
+62429a22-1596-4932-b573-fc4962ab1db5	Wanted Person Detained at Airport	patient	0	only 'minor injuries' tasks (treated on scene, no hospital)	Missions/1e50a653-c540-4812-a58f-270c7059d339.mission	mixed:medical+police
+1319739a-2a52-455c-8350-eae1f6c54eed	Workplace accident (laceration)	patient	0	has 'Injured person' task, but light by name: cut	Missions/ed762bd3-941d-47c9-b7de-1e1cf249ae9b.mission	medical
+f2fa1ed1-2e22-4d1b-a3d4-c489520343d1	A prisoner in transit has taken a seizure.	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/3be466ae-c884-414d-99fa-51d4c12f833e.mission	mixed:medical+police
+23ea7e4d-8d2b-4c9a-996a-cc790466c7e8	Accident during cable works	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/fdf3c696-af2f-48f3-aa76-7cc5634933e3.mission	mixed:medical+fire+police
+79e102d7-80da-4935-9beb-15ed727a107a	Acute breathing difficulties	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/5c068e9c-5997-40b8-b3e9-d4fc122f053b.mission	medical
+b1882df8-20d5-418c-8fe5-fb5aba112da9	Allergic reaction after insect bite	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/04f32363-5c6c-4174-b50f-6ec2faeaf73f.mission	medical
+1a427cb9-a9db-4583-8663-9b1ea9732302	Apartment fire	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/c9edae50-7a8b-46d5-8226-8a4bf957d48f.mission	mixed:medical+fire+police
+86f450e0-1203-4a52-8132-096046dd2deb	Arrest at the train station	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/d8236fd9-e9b6-46ce-9749-62d9269aebe6.mission	mixed:medical+police(SWAT)
+8eb3a43e-610e-441b-8387-1c91b05bc84e	Burglary alarm	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/1f93b91e-adfc-415c-9e52-255fc616fb81.mission	mixed:medical+fire+police
+6607bdeb-c655-4a54-b540-7e2beed27036	Burglary in a residential building	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/3a73feff-6b9b-47c0-abb1-0e7fc0307980.mission	mixed:medical+police(SWAT)
+586a1a90-0e11-43a6-8464-9f25442aa409	Car crash on intersection	patient	2	'Injured person' task x3 (doctor + ambulance), hospital probability 0.5	Missions/a562fa69-ec18-4744-ac77-ab95afa2368a.mission	mixed:medical+fire+police
+1d5ea672-bfaa-4eb6-85c8-3270accb485e	Car crashed into crowd	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/9bb1ddeb-cdcf-4c5d-b1a5-056cfd495b7d.mission	mixed:medical+fire+police(SWAT)
+60d59b3e-ccaa-419f-a968-5ce9e287bfe9	Child hit by a car	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/bb98b6b8-a5a0-4797-a163-344638a35c37.mission	mixed:medical+police
+06582339-b16d-475c-b437-7c69af26a5ef	Child hit by car	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/baf428b3-1d7e-431e-81c4-7ec792581ddb.mission	mixed:medical+police
+559bf732-59b5-4852-951c-6c42d875657d	Child trapped	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/1be15182-3591-4ad0-9d44-ee3f68c0d49b.mission	mixed:medical+fire+police
+1d61fdd9-c32d-4faa-b22e-a71c4d91a6c0	Circulatory collapse in a church	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/dbb6d52d-4359-4852-a7cc-2445974b73af.mission	medical
+73277f55-45e4-4b28-8720-81f93c940f97	Clan apartment raid	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/db23d274-d015-427b-bc2c-4db2d9d0fb05.mission	mixed:medical+police(SWAT)
+a545324e-5f3c-419a-9361-4b001bda5339	Deep fryer fire at restaurant	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5/0.8	Missions/a0025c30-6916-452d-ab83-91c83b0bb652.mission	mixed:medical+fire+police
+82c89b62-3867-4edb-a97a-c04e81b14694	Domestic violence with estrangement	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/00e6f7ef-c8cb-4886-a1be-8fe5e70acfc9.mission	mixed:medical+police(SWAT)
+f930b03f-82ff-4e70-a402-90297a901281	Emergency bracelet triggered	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/82ada627-5b3f-4337-acf5-04c2c2289890.mission	medical
+8c99a957-0887-4465-9186-d97ebfac55c0	Emergency landing	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/e7300f19-0c86-42a0-9268-c8c30c7aaec7.mission	mixed:medical+fire
+f77bfa0a-1925-4f3a-86ec-9591008ac7ba	Emergency on a fairground ride	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/7c1480e1-12be-4626-ad77-ccc7cdf8ee29.mission	mixed:medical+fire+police
+f23e8caf-282f-426f-8768-c3404f3afcc7	Explosion at an illegal drug lab	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/76cf730d-d299-4162-8c17-53d7f96f7473.mission	mixed:medical+fire+police
+c6f2bf28-7125-4170-8baa-10fe3bccfcfe	Failed parachute jump	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/e061fd3d-ccd5-47bc-8ea4-5ab4e7f5220d.mission	mixed:medical+fire+police
+243bd88d-8325-4e0c-84af-7d66536cabf0	Fire alarm system at office building	patient	2	'Injured person' task x3 (doctor + ambulance), hospital probability 0.5	Missions/38148c49-6a7d-49f4-b783-fa9de3b92e5c.mission	mixed:medical+fire+police
+c6f1dbc3-d50e-4285-bf3e-d1de99b1fc4e	Fire alarm system triggered at a school	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/8684b055-6bd7-4195-9044-4a7436929983.mission	mixed:medical+fire+police
+bd3d200c-4f08-44bb-bdd8-81d8ec27a708	Fire at campsite	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/e7080ce7-64bb-45bd-a493-ef10b284ec14.mission	mixed:medical+fire
+605c9b90-f8e9-49da-b3bf-97094992c7ca	Fire at exhibition hall	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/600e39eb-e7bb-4568-9488-5dfb102eb1a7.mission	mixed:medical+fire+police
+5c9a0847-8aeb-4b52-bb51-9e1c5bfae4fd	Fire at scrap yard	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/e829a3d0-85a0-47c7-9a36-f94e5dd13d06.mission	mixed:medical+fire
+9265550d-4ad5-42c5-bb6e-1e746a457fe9	Fire in industrial building	patient	2	'Injured person' task x3 (doctor + ambulance), hospital probability 0.5	Missions/93dcb373-bce4-4677-a6c1-aef974925f3b.mission	mixed:medical+fire+police
+d4fe2ca1-c13d-430c-81da-928c97db2f10	Fire in underground parking garage	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/a6858d48-ef44-418c-a26d-ac11c8311e8b.mission	mixed:medical+fire
+ccf9a6ec-c990-4bd9-bb8f-0da580fa82e4	Fire on regional train	patient	2	'Injured person' task x3 (doctor + ambulance), hospital probability 0.5	Missions/ea690f93-1d37-495c-aeb9-6b9396ed176b.mission	mixed:medical+fire+police
+95d8e67d-3487-4397-9478-1ff8244fcfe1	Found a World War bomb	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/4022017f-021d-4d5f-b2bd-87e96d8b5e9b.mission	mixed:medical+police
+31fba844-2460-4498-afb6-18db972c2cd1	Gas Leak at a School	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/9c651680-c5b7-4af2-b18f-41e2a9d1a85d.mission	mixed:medical+fire+police
+c4cad752-22b9-4b94-b294-45cc8d66a0c9	Gas leak in a laboratory	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/986ece35-a0cf-4dbf-a6af-a8b33ec9b232.mission	mixed:medical+fire+police
+83e201ca-04d7-4789-9971-b66d6d517ed1	Gas station fire	patient	2	'Injured person' task x4 (doctor + ambulance), hospital probability 0.5	Missions/75054030-e435-4506-8583-7c2f8419a303.mission	mixed:medical+fire+police
+2167ed10-49be-401d-9784-a36da9332baf	Head injury at ice rink	patient	2	'Injured person' task x3 (doctor + ambulance), hospital probability 0.5	Missions/c12c81ad-6f09-4d32-a1e3-3418b19116c2.mission	medical
+99613c36-a7e0-4670-9523-7b6b8b466ca0	Heart attack of an obese person	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 1	Missions/89c09c54-90dd-4b8b-854f-842262a2d149.mission	mixed:medical+fire+police
+d5cf3d6a-e95c-4516-b328-d9a2d4577d47	Heatstroke at a festival	patient	2	'Injured person' task x3 (doctor + ambulance), hospital probability 0.5	Missions/d1c6d8a7-d1c8-4697-a4ff-6b593c109533.mission	medical
+ddd16f4a-19b4-4796-88ce-60dd431a7f85	Helpless person in their apartment	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/cbb59051-c054-42f7-94ae-6b86bd5e28e1.mission	mixed:medical+fire+police
+bd7ad637-ecf5-4f8d-ab9a-3188716f82e5	Hit against drug dealers	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/5447c2d1-efb7-4eca-b8cf-ef284c028bf0.mission	mixed:medical+police(SWAT)
+08b9f80e-36f1-440c-a87e-c2c2dc3da225	Hunting accident	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/92e83f10-36f7-437d-98cb-955b56defc20.mission	medical
+765a8bfb-568d-4f0a-84b2-71049426838f	Illegally parked vehicle	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/80fea267-9cf4-4f17-b5f8-235305ca8d20.mission	mixed:medical+fire+police
+17192422-0184-46f6-a0b1-cb6e2bfd3fcb	Insect bite baby	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 1	Missions/8ef5f26e-72d5-4d92-ac72-cf72396bb8e7.mission	medical
+e1d6817b-e42f-4968-ab03-18e6821b27cd	Kitchen fire	patient	2	'Injured person' task x3 (doctor + ambulance), hospital probability 0.5	Missions/11f16113-62d0-4378-b5ed-2043e5fbc715.mission	mixed:medical+fire+police
+09e15821-d461-42e1-beae-e9446d852d0e	Knife threat on the platform	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/05fda148-49dd-44aa-b44c-6a3c57dcd714.mission	mixed:medical+police(SWAT)
+b28e7fda-f013-4d6b-b7f7-7be759440890	Lightning strike on football field	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.6	Missions/5d447c12-10ab-4744-8d47-b6f077f83ed0.mission	medical
+f2dd82a4-0716-4d17-b154-b89864e39c13	Loose roof tiles (storm damage)	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/b5ada1fd-436f-4e78-84b8-70332c399d33.mission	mixed:medical+fire
+01febbdd-7e3b-479b-b4e9-a631e6b5ac92	Major fire at lumber yard	patient	2	'Injured person' task x3 (doctor + ambulance), hospital probability 0.5	Missions/40002c27-4a5e-4604-a329-b45d53db9bfb.mission	mixed:medical+fire+police
+f9d7cf9f-0287-4e78-a55f-4cbe50834c9b	Mass casualty incident after sports event	patient	2	'Injured person' task x3 (doctor + ambulance), hospital probability 0.2/0.6/0.9	Missions/762c8240-0ae3-4fc7-9880-c56efa391eed.mission	mixed:medical+police
+3361df55-11d6-4007-a441-e473d79c0ee5	Medical emergency	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/58242630-23ad-46f1-be68-d0cea090f198.mission	mixed:medical+fire
+e43b37cd-b2a1-4f4c-9be4-2aa909c84836	Medical emergency at the stadium	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/4c90bce8-8224-46ac-933e-d61faf97a4b9.mission	medical
+3fd4b87b-566e-4574-91a2-a3e327ae6b48	Medical emergency behind closed doors	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/5e6bd7d2-b67b-4bcc-aa37-85729d1a3cbb.mission	mixed:medical+fire+police
+71aaaf1a-b674-412f-bec8-fb12e4d1ae5a	Medical emergency in a store	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/135d5a47-c6ef-44b3-927c-863d8c74f618.mission	medical
+80c805ed-b45c-4828-adcd-79a6742864a5	Medical malpractice	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.7/1	Missions/691d48b1-9c42-4417-bb79-158d0928eb66.mission	medical
+75fd9a7f-0314-4e0d-8218-c989b74945cf	Noise disturbance at cemetery	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/aeb22dae-6323-42da-bc0e-3b87ef752b81.mission	mixed:medical+police(SWAT)
+bcfe3a62-e865-45c3-8d69-46f5acf15a8d	Older person has fallen	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/cb86ab10-2a95-46f1-89d8-04b51a16c437.mission	medical
+6f8752f2-b70a-4904-af6f-f764c3bdb144	Opioid Overdose	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/3f3a6c9f-a224-4d30-963e-41734ec129bb.mission	mixed:medical+police
+51a08950-6bcc-4e6e-aed9-21a10868bb3f	Patient unconscious at the doctor's office	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/094e221d-59db-4700-b104-be3f6034f8e6.mission	medical
+35d09604-8ee3-4ed9-83f0-ec96399b8216	Person collapsed	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/b87a0aff-13eb-4c47-aaf8-28230f9bc7aa.mission	medical
+a85d651a-5f9e-420c-9d95-30e996203101	Person collapsed on the street	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/49d1be80-75b3-432e-8a93-3bcbbdc66b4d.mission	mixed:medical+police
+3571604f-70d6-416e-a512-c1608fade251	Person drowning	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/924750ef-8c1c-4242-a102-cf9e7a411e9a.mission	mixed:medical+police
+dc58dd1d-df8a-47dd-a0df-3ffb2193661f	Person fell from bicycle	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 1	Missions/55854134-f37c-4402-affd-a9cacfaa1c3c.mission	mixed:medical+police
+1ccd630b-48cb-4003-93eb-ab7323381d22	Person hit by train	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/42038a87-b26b-4ffd-b409-2d5a2b120033.mission	mixed:medical+fire+police
+28d18b2b-ae8a-4c82-b3eb-8f9c7024b008	Person locked in freezer room	patient	2	'Injured person' task x3 (doctor + ambulance), hospital probability 0.4/0.6/0.8	Missions/9d9464a4-3407-4b31-b191-a5d713170b79.mission	mixed:medical+fire+police
+d8863b3f-906a-4363-bb32-3300bc287ad7	Person on train tracks	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/2731fcb3-1c0a-4c8d-9cd7-445a3d033b68.mission	mixed:medical+police
+072cbe6c-b1ff-4ac4-90fa-f81c75dd165a	Person trapped in elevator	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/85c29c66-906f-4cef-9854-567096156a1b.mission	mixed:medical+fire
+64e9722f-8474-481b-955a-b8e1fffdca38	Person under container	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/2ab637bb-007f-4682-a9eb-3bd05a6fde58.mission	mixed:medical+fire+police
+b1de90da-8b97-4ff3-a6f8-7f0988a7627c	Person with circulatory collapse	patient	2	'Injured person' task x3 (doctor + ambulance), hospital probability 0.2/0.4/0.6	Missions/4fe35986-501e-44d0-88d7-25a6e701e7c9.mission	mixed:medical+police
+ba6d7ccf-2f55-476b-8b8e-3f3dafdf99d3	Personal accident on the tracks	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/bf5800c4-e677-4e56-87e5-39c1af03b50a.mission	mixed:medical+fire+police
+6f442b58-b7a3-4c88-8672-d5fd1a9a3a15	Plane crash	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/cdc9e4a2-4844-440c-919d-802c59fb730c.mission	mixed:medical+fire+police
+23105d38-ceb1-4b04-8ff0-6669f7da6e7d	Possible arson	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/ada877c6-bd09-4771-80c3-d855427d7f51.mission	mixed:medical+fire+police
+89146176-1d6d-419a-ac5b-01c8eb6989e2	Prison break	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/c66fd64a-67db-4e60-ab32-b52739c76ade.mission	mixed:medical+fire+police(SWAT)
+700c67db-18ce-4d45-b475-b0f3a42d521c	Release of hazardous material at an industrial plant	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/6a1d976b-0be0-4582-8f94-459db35ba4f7.mission	mixed:medical+fire+police
+e0f7ec24-66e4-47f5-b770-e08f358ab03d	Seizure (unclear situation)	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/e2541893-ffe9-4174-98e2-878bf8a033e4.mission	medical
+463806db-80b7-4833-a67e-39376a52b711	Shooting	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/ccb75fc0-09b1-45e7-9e48-b9fde300985c.mission	mixed:medical+police
+781d37ed-6a33-4855-9042-51dfea7a1a67	Shortness of breath after an insect bite	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/3f64c76c-f5e8-4c1b-97aa-9e736e7c2a37.mission	medical
+02ee4558-c335-40dd-9d7e-c0d195bdd8b5	Silent alarm at bank	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/6780c2c4-2bf2-4ce4-bf56-b6fdb386f98e.mission	mixed:medical+fire+police(SWAT)
+a6fdcb8a-1c8f-4d28-b0d6-41ade5335a9a	Smell of gas in apartment	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/a2f354ef-8955-4cbd-8efb-0872da915e18.mission	mixed:medical+fire+police
+fd1bb6c5-5603-4824-ad57-7f0a8a8ddaa3	Smoke detector triggered	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/5757a309-d723-4f4a-8750-3dbb3c648cbb.mission	mixed:medical+fire+police
+cb6d3149-7193-4ad1-ac3b-3827f6c32566	Smoke detector triggered	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/dea93dee-e2c6-4c31-b2ba-d2ad3ade3ece.mission	mixed:medical+fire+police
+b86aa6c9-e593-4218-afa4-da8740ab5bb9	Suffocation by object	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/8d62430c-4256-46d3-a44a-31ea07663380.mission	medical
+0f062b5b-ab0a-4a03-b0f8-b6f803a6c2b9	Supermarket robbed	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/c811c169-8c0c-4b2b-b3b3-060a988a74ff.mission	mixed:medical+police(SWAT)
+85d27c58-2c88-4e98-b0b3-423ab07e9d0b	Suspected car parts theft	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.4	Missions/e7d493d7-85e4-481a-a8db-6c2904ccc470.mission	mixed:medical+fire+police
+a76ce556-50dd-47be-a4f0-db8e7afdef23	Suspicious person at school	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/494d9c8c-71b8-4905-951b-99e80d2a47c4.mission	mixed:medical+fire+police(SWAT)
+205c6aa8-4a1f-410b-b44c-eae8241d7849	Suspicious vehicle in the forest	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 1	Missions/be982dcd-4ce5-4b9d-b94d-25cacad2f4f1.mission	mixed:medical+fire+police
+70664a76-a411-4407-bd05-54d4467f2f3d	Threat at the casino	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/c1e1a615-cb20-4455-b787-2b0549d9a3db.mission	mixed:medical+police
+ff067e10-9df6-471f-8f87-59e3ad89357b	Tornado Emergency	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5/0.8	Missions/9ea89a1a-9a01-48d0-a238-783b6be0e50b.mission	mixed:medical+fire+police
+ec22a3f8-7d46-4578-aa5f-c66fbd2b18ce	Traffic Accident	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/e3fab229-9528-48c6-846a-c0a465899b2e.mission	mixed:medical+fire+police
+376d8486-65a5-49e6-a937-a192b6b83b85	Traffic Accident Involving Multiple Parties	patient	2	'Injured person' task x3 (doctor + ambulance), hospital probability 0.5	Missions/aa067e71-15c8-4043-bbaa-885f04c4a23b.mission	mixed:medical+fire+police
+6a43b851-13c2-4cf4-bd96-cbfdef9fcd44	Traffic accident	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/9ba1db72-4974-4844-85c8-90efd8a9a0cb.mission	mixed:medical+fire+police
+d6d218a7-ca55-41f6-9709-e0dac9a7b9cc	Traffic accident involving a bus	patient	2	'Injured person' task x3 (doctor + ambulance), hospital probability 0.5	Missions/c2da1331-db25-4a56-a647-3e2fa848b60b.mission	mixed:medical+fire+police
+dba67954-a2d9-4f3b-9bee-f48cbe042d8f	Traffic accident involving a truck and a car	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/3f308db1-f5f2-4c5f-97e2-01e8536be222.mission	mixed:medical+fire+police
+7102e23a-eb9d-485e-8dab-b577bf7c1263	Traffic accident with personal injury	patient	2	'Injured person' task x2 (doctor + ambulance), hospital probability 0.5	Missions/59e16561-2319-4fca-b589-415a4603f44e.mission	mixed:medical+fire+police
+888a3cb2-6b8d-4648-8e07-ab3f199f0c92	Train collides with tree trunk	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/a816a50a-cb56-4753-8068-df74d9b14381.mission	mixed:medical+fire+police
+4ddeeefa-e103-4d8b-b9f6-78e49cb775dd	Trespasser on the railway	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 1	Missions/39a1b8c0-aca7-4848-8af7-488c101eb500.mission	mixed:medical+police
+d0a76bd5-a19e-4e83-9f31-d1a1f6231c2e	Unconscious Person	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/c3ef023e-3105-4947-bc2c-c619a78f65fd.mission	medical
+c6ffc613-4e4c-4653-9413-19bd8d976e0a	Vehicle into residential house	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/e4bbcb61-5c95-4d3c-806d-8f0ecba8060f.mission	mixed:medical+fire+police
+e7e99d3f-1b47-4961-bc9d-6982aeeba3cb	Vehicle into tree	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.9	Missions/5176a273-9fa3-452c-9efc-782bbb1dea37.mission	mixed:medical+fire+police
+b18f33b2-978c-437a-ab7f-ad93dda245d1	Wanted criminal	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/65593b64-7fc2-4c88-99b9-ef5ae2bed8e7.mission	mixed:medical+police(SWAT)
+763944a7-3164-4a44-99db-9ebed116b210	Warehouse Fire	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/d5827e30-5bec-4faa-899c-13aa4a9e61f7.mission	mixed:medical+fire+police
+4226c728-127f-42cd-a390-360b6c469ac5	Worker trapped in machine	patient	2	'Injured person' task x1 (doctor + ambulance), hospital probability 0.5	Missions/b5ce55bb-234b-45c4-ae2f-9c7bcef9fc7b.mission	mixed:medical+fire+police
+4f777359-3aea-5d46-91c4-f8c59bec0888	Banned guest returns to a night club	detainee	0	trespassing, drunk	Missions/25e153c4-9d50-5a0b-97b0-af64336d9f7e.mission	police
+d4c4ee17-8368-5c29-bdf6-c4120b6c2220	Dispute over a parking space	detainee	0	brawl	Missions/6d1fff4f-84c5-52bd-b5e3-fcb434655a8a.mission	mixed:medical+police
+8b0d1a2d-f7c0-525e-88a4-c16b41f4226a	Drunk driver hits parked cars	detainee	0	drunk driving	Missions/12cb69c7-7e08-5573-8619-bbe099b1cb5f.mission	police
+1a9e196b-69a2-5ae7-8327-1b6bd56ce6fd	Drunk guest riots in a restaurant	detainee	0	drunk and disorderly	Missions/49afc9c3-112c-5302-80c5-6e951f23ec69.mission	mixed:medical+police
+743b560e-a44a-51ff-a894-1a0f8d5cfc61	Illegal fireworks in a courtyard	detainee	0	public nuisance	Missions/7dc6b54b-b63a-5486-ba97-e1716e441194.mission	police
+477262c6-cff5-562f-9973-a60c69edfe42	Mass food poisoning at a wedding	detainee	0	verbal abuse, obstructing rescuers	Missions/79b1edd1-1e3e-50e6-a7b7-1991f25ea8a9.mission	mixed:medical+police
+639286a3-5983-5505-ab63-7eed1d9a88a8	Break-in at a school at night	detainee	1	burglary	Missions/98bc061a-02a4-5df3-90ce-0c1dfe6c3341.mission	police
+34dfe1be-c236-5382-86e1-c3b7f014c13a	Break-ins into parked cars	detainee	1	theft from vehicles	Missions/18838dd2-c04b-546f-93e3-d3dc552e6e25.mission	mixed:fire+police
+53606fd8-416c-5f72-b807-882c9e643579	Graffiti sprayers at the station	detainee	1	vandalism	Missions/f6956996-527c-587f-8142-381961dfbabc.mission	police
+fa852977-5015-554c-ae4f-27343adbb8c4	Hit-and-run driver spotted	detainee	1	hit-and-run	Missions/81e74319-bf8d-5bd9-887b-2f403a8f5789.mission	police
+a88733f3-1818-5d12-b71c-76f9a189452f	Illegal car meet at a parking lot	detainee	1	dangerous driving	Missions/6e87bba5-9e94-508f-9636-689e74894f58.mission	police
+ccdd3430-08b8-5992-b02f-890fc30146f1	Missing schoolchild	detainee	1	child neglect	Missions/d56ec603-131a-5b54-b233-b0911ebe83e9.mission	police
+d222091c-7dd4-5999-bdcd-1c80fb89769f	Shoplifter caught	detainee	1	theft	Missions/9b840932-a732-5e74-91c4-c6a51e5529d2.mission	police
+a8965ef3-8570-55ae-8509-4eb0b12ed7ea	Apartment fire with trapped people	detainee	2	arson	Missions/8f7d7847-3ece-5217-a67d-606b1eb8fdf9.mission	mixed:medical+fire+police
+f02f4039-ebc1-594e-84c3-cf8b9163df0f	Armed burglary in progress	detainee	2	armed suspect / weapons	Missions/ec1e836a-469d-56c6-ba52-7b48253d4386.mission	mixed:medical+police(SWAT)
+264023e0-be6a-5322-81b0-393f44bb9e37	Armed carjacking	detainee	2	armed suspect / weapons	Missions/c2eb2799-8ebb-545b-bee1-695146ae5144.mission	mixed:medical+police
+38059cab-f2b5-5ccb-abb9-13fa5bf2af62	Armed ex-employee in an office	detainee	2	armed suspect / weapons	Missions/5c4acab1-690e-5cec-9489-7b861b06ec05.mission	mixed:medical+police(SWAT)
+c9fa85da-ed7b-5a12-9b9c-8a50c51c54bc	Armed man at a cinema	detainee	2	armed suspect / weapons	Missions/6a5219be-b3ce-5a71-a3ac-b26164fa481a.mission	mixed:medical+police(SWAT)
+71517d88-ab46-5256-bb8b-7977443918ae	Armed man at the train station	detainee	2	armed suspect / weapons	Missions/36385359-8272-58a5-b156-f4ba56b6d693.mission	mixed:medical+police(SWAT)
+78ec2d18-b3d2-55c3-9804-491e799ecac3	Armed man in a hotel room	detainee	2	armed suspect / weapons	Missions/348436d9-aacd-5344-b6da-d867210e80d6.mission	SWAT
+b8b694ea-341f-53f2-80d3-1e3e694865fa	Armed racketeer threatens a restaurant owner	detainee	2	armed suspect / weapons	Missions/48cb3c94-325b-5b53-9e5e-398fb696a86e.mission	police
+025c1f23-16da-5c8d-9910-787897e0f8e6	Armed robbery at a casino	detainee	2	armed suspect / weapons	Missions/be6180e2-de13-5786-9f56-4c0f7569e83b.mission	SWAT
+93e5f3ac-54c9-5a84-a1d0-60dc8cb9944f	Armed robbery of a jewellery store	detainee	2	armed suspect / weapons	Missions/93fe262f-cf3a-5fed-b631-53bd6aad671d.mission	mixed:medical+police(SWAT)
+12c817af-a642-54ed-9def-fed64cb9fc10	Armed robbery of a post office	detainee	2	armed suspect / weapons	Missions/270f53c8-a92e-5153-864f-a6990d4f975b.mission	mixed:medical+police(SWAT)
+0f79b34b-c61d-5f0d-a2e6-686df70cd655	Armed robbery of a taxi driver	detainee	2	armed suspect / weapons	Missions/11fbe077-9e09-5967-a3d6-55eb2effd9a4.mission	mixed:medical+police
+4f895131-2d9b-56cd-a710-5f5518d64a51	Bank robbery with hostages	detainee	2	armed suspect / weapons	Missions/bdcdd760-35a8-52e7-a7fd-9e875b3c0772.mission	mixed:medical+police(SWAT)
+e329bf01-9070-5f9d-84c4-ef8ee1b422ed	Barricaded suspect	detainee	2	armed suspect / weapons	Missions/99603bee-6cc4-55b2-9561-9bea370a0cf8.mission	mixed:fire+police(SWAT)
+7fc72ae1-4c28-55a5-9df7-036ecbccfb84	Cash-in-transit robbery	detainee	2	armed suspect / weapons	Missions/ec86fd58-0390-5f46-8620-c455e337b972.mission	mixed:medical+police(SWAT)
+5936c431-8d9f-59cd-bc38-148dbd448569	Domestic dispute with a gun	detainee	2	armed suspect / weapons	Missions/dc276920-bc29-5a70-a764-4e909a290d66.mission	mixed:medical+police(SWAT)
+460757d2-f0fb-5138-8ac7-c79222b71203	Drive-by shooting	detainee	2	armed suspect / weapons	Missions/0bbdfa3e-42af-59b3-8edf-ad3c77f248d3.mission	mixed:medical+police
+79515c82-0950-5de9-abe5-83b358b3b10f	Gang fight with weapons	detainee	2	armed suspect / weapons	Missions/5b0898e0-8423-5423-a615-4c153c17a400.mission	mixed:medical+police(SWAT)
+5e0ee2d2-1498-599f-a534-766b3ca7eebc	Gang shootout at a restaurant	detainee	2	armed suspect / weapons	Missions/7a02cc5a-44cf-5e49-a4df-bcf0419995e2.mission	mixed:medical+police
+99c89b2e-86f5-59ec-82ba-d0f3a09b0b0e	Gunman at a shopping centre	detainee	2	armed suspect / weapons	Missions/33fbcf06-3bdd-552f-9f94-bbea5c9181fa.mission	mixed:medical+police(SWAT)
+87f95c1e-0c19-5640-bc69-68981e513b8b	Hostage taking at a petrol station	detainee	2	armed suspect / weapons	Missions/3a3d5b39-c57d-5ca4-a3a4-7eb6dab130b7.mission	mixed:medical+police(SWAT)
+599189a7-695d-5279-9b0e-da765b56bf8e	Hostage taking at a pharmacy	detainee	2	armed suspect / weapons	Missions/7121d262-aa66-5d34-8002-e1004a908440.mission	mixed:medical+police(SWAT)
+385685a9-7dda-5589-9472-503176e4a9d0	Hostage taking at a school office	detainee	2	armed suspect / weapons	Missions/36f6b457-272d-5431-92f7-f9f54a117dbe.mission	mixed:medical+police(SWAT)
+5102fe6e-e9dd-5cfe-b484-877ce6feaf4a	Hostage taking on a bus	detainee	2	armed suspect / weapons	Missions/260ec752-37a0-582f-9d83-eb5cfdb94958.mission	mixed:medical+police(SWAT)
+cb0bc73a-68a6-55ab-abfa-959e05ec43b7	Knifepoint robbery at a late-night shop	detainee	2	armed suspect / weapons	Missions/0c53acb0-a673-5ddb-af89-7d01e0e05deb.mission	mixed:medical+police
+006b6a22-3ba7-5734-97d0-d12f77fc8ad8	Man with a machete at a tram stop	detainee	2	armed suspect / weapons	Missions/fd2cf201-a107-59b0-9dbf-9986ad76ce3a.mission	mixed:medical+police(SWAT)
+0b225544-88d6-5785-b0e0-cf3ceb04a759	Raid on illegal arms dealers	detainee	2	armed suspect / weapons	Missions/4d004bd3-4df9-556f-ab78-a3408f805aae.mission	mixed:medical+police(SWAT)
+ed0a727b-db7b-53fb-981f-2a77a75fb912	Shootout after a police chase	detainee	2	armed suspect / weapons	Missions/17e20d19-2a56-5b70-bd9c-f6e337a3ea57.mission	SWAT
+57c0bde4-8ee5-5799-b34c-2cb6464c2ffa	Shootout at a parking lot	detainee	2	armed suspect / weapons	Missions/62e67cff-8585-51d7-910a-bc6323255ca8.mission	mixed:medical+police
+ed79d7bf-a416-5072-b6e8-11ee77b22bdc	Shots fired at a night club	detainee	2	armed suspect / weapons	Missions/ce38a8fc-378b-5e0a-8c56-0e56ccd0b3a4.mission	mixed:medical+police
+8daf3040-2ce2-5dde-bedc-6dc0546b4584	Sniper on a roof	detainee	2	armed suspect / weapons	Missions/2aeb8554-eb11-573b-b22d-f2883c9c71a8.mission	mixed:medical+police(SWAT)
+264023e0-be6a-5322-81b0-393f44bb9e37	Armed carjacking	patient	0	minor injuries, treated on scene	Missions/c2eb2799-8ebb-545b-bee1-695146ae5144.mission	mixed:medical+police
+38059cab-f2b5-5ccb-abb9-13fa5bf2af62	Armed ex-employee in an office	patient	0	minor injuries, treated on scene	Missions/5c4acab1-690e-5cec-9489-7b861b06ec05.mission	mixed:medical+police(SWAT)
+d4c4ee17-8368-5c29-bdf6-c4120b6c2220	Dispute over a parking space	patient	0	brawl injury	Missions/6d1fff4f-84c5-52bd-b5e3-fcb434655a8a.mission	mixed:medical+police
+e8d493b0-28be-596a-9824-d9584c150ca9	Domestic disturbance	patient	0	minor injuries, treated on scene	Missions/7bd88227-6f07-5194-9e59-f54fbed3b42e.mission	mixed:medical+police
+1a9e196b-69a2-5ae7-8327-1b6bd56ce6fd	Drunk guest riots in a restaurant	patient	0	brawl injury	Missions/49afc9c3-112c-5302-80c5-6e951f23ec69.mission	mixed:medical+police
+96db54eb-edaa-542c-84ad-0c6cadf2deef	Explosion in a car workshop	patient	0	minor injuries, treated on scene	Missions/48b79b4b-dcb2-57f6-b2e9-0842a2b43960.mission	mixed:medical+fire+police
+97f1ed0b-f0e8-5248-910e-27397b4cceb4	Fire in a student dormitory	patient	0	minor injuries, treated on scene	Missions/cbad7042-e1dd-5ca6-badd-671fc4c72d76.mission	mixed:medical+fire+police
+4f1eeceb-db87-5502-bfa2-bc39d9c8a538	Football fans clash after a match	patient	0	brawl injuries	Missions/fe334f9e-040a-52a5-952d-d6c58299b3b0.mission	mixed:medical+police
+599189a7-695d-5279-9b0e-da765b56bf8e	Hostage taking at a pharmacy	patient	0	minor injuries, treated on scene	Missions/7121d262-aa66-5d34-8002-e1004a908440.mission	mixed:medical+police(SWAT)
+385685a9-7dda-5589-9472-503176e4a9d0	Hostage taking at a school office	patient	0	minor injuries, treated on scene	Missions/36f6b457-272d-5431-92f7-f9f54a117dbe.mission	mixed:medical+police(SWAT)
+32a1279c-4106-5552-b23f-6c4ba41fe5ad	Pub fight	patient	0	brawl injury	Missions/d3789f1d-741e-5d57-80c1-a8ec5f4bc3ab.mission	mixed:medical+police
+e5156b49-d8c1-5a14-8257-916fe5206f10	Shelf collapse in a DIY store	patient	0	minor injuries, treated on scene	Missions/d9bbca4c-2120-54d5-a62c-f3ac9e73c720.mission	mixed:medical+fire
+a8965ef3-8570-55ae-8509-4eb0b12ed7ea	Apartment fire with trapped people	patient	2	serious injuries (fire / accident)	Missions/8f7d7847-3ece-5217-a67d-606b1eb8fdf9.mission	mixed:medical+fire+police
+f02f4039-ebc1-594e-84c3-cf8b9163df0f	Armed burglary in progress	patient	2	serious injuries (armed incident)	Missions/ec1e836a-469d-56c6-ba52-7b48253d4386.mission	mixed:medical+police(SWAT)
+c9fa85da-ed7b-5a12-9b9c-8a50c51c54bc	Armed man at a cinema	patient	2	serious injuries (armed incident)	Missions/6a5219be-b3ce-5a71-a3ac-b26164fa481a.mission	mixed:medical+police(SWAT)
+71517d88-ab46-5256-bb8b-7977443918ae	Armed man at the train station	patient	2	serious injuries (armed incident)	Missions/36385359-8272-58a5-b156-f4ba56b6d693.mission	mixed:medical+police(SWAT)
+93e5f3ac-54c9-5a84-a1d0-60dc8cb9944f	Armed robbery of a jewellery store	patient	2	serious injuries (armed incident)	Missions/93fe262f-cf3a-5fed-b631-53bd6aad671d.mission	mixed:medical+police(SWAT)
+12c817af-a642-54ed-9def-fed64cb9fc10	Armed robbery of a post office	patient	2	serious injuries (armed incident)	Missions/270f53c8-a92e-5153-864f-a6990d4f975b.mission	mixed:medical+police(SWAT)
+0f79b34b-c61d-5f0d-a2e6-686df70cd655	Armed robbery of a taxi driver	patient	2	serious injuries (armed incident)	Missions/11fbe077-9e09-5967-a3d6-55eb2effd9a4.mission	mixed:medical+police
+4f895131-2d9b-56cd-a710-5f5518d64a51	Bank robbery with hostages	patient	2	serious injuries (armed incident)	Missions/bdcdd760-35a8-52e7-a7fd-9e875b3c0772.mission	mixed:medical+police(SWAT)
+d10047b7-b8b3-5c89-8b08-4ad64b5004a3	Basement fire in an apartment block	patient	2	serious injuries (fire / accident)	Missions/fa0f400a-7648-5117-b7eb-5d82047f11b5.mission	mixed:medical+fire
+3cabfef9-adeb-5c69-96e6-8a42322f3b67	Bus collides with a car	patient	2	serious injuries (fire / accident)	Missions/3c0eddd5-5242-555e-9f0c-7cd3fd440e18.mission	mixed:medical+fire+police
+a6d43643-71e7-57cb-918a-c2a5cbecda73	Car overturned in a ditch	patient	2	serious injuries (fire / accident)	Missions/18ab9d22-c5ad-582f-a5af-c1f45e1f9297.mission	mixed:medical+fire+police
+190a2018-5226-56d9-a9d0-d71a951b9bc5	Carbon monoxide poisoning	patient	2	serious injuries (fire / accident)	Missions/db45a46d-c6bc-54aa-936b-e1f5c79dafab.mission	mixed:medical+fire
+7fc72ae1-4c28-55a5-9df7-036ecbccfb84	Cash-in-transit robbery	patient	2	serious injuries (armed incident)	Missions/ec86fd58-0390-5f46-8620-c455e337b972.mission	mixed:medical+police(SWAT)
+85a8fec3-d424-57d4-bfa6-835a9797aeed	Chemical accident in a school lab	patient	2	serious injuries (fire / accident)	Missions/e5c8cd61-0082-563b-bc67-deea6aaf9c7b.mission	medical
+5936c431-8d9f-59cd-bc38-148dbd448569	Domestic dispute with a gun	patient	2	serious injuries (armed incident)	Missions/dc276920-bc29-5a70-a764-4e909a290d66.mission	mixed:medical+police(SWAT)
+460757d2-f0fb-5138-8ac7-c79222b71203	Drive-by shooting	patient	2	serious injuries (armed incident)	Missions/0bbdfa3e-42af-59b3-8edf-ad3c77f248d3.mission	mixed:medical+police
+3603e4d0-1938-56fc-a1b9-7c907e85f513	Fire at a shopping centre	patient	2	serious injuries (fire / accident)	Missions/401ab73c-1e74-5fe2-a63f-8d7a0623236c.mission	mixed:medical+fire+police
+476e79a8-73c0-5775-ad22-64a4c20962ef	Forklift accident in a warehouse	patient	2	serious injuries (fire / accident)	Missions/47a9dfac-ed0a-57e6-beed-0ac411108695.mission	mixed:medical+fire+police
+79515c82-0950-5de9-abe5-83b358b3b10f	Gang fight with weapons	patient	2	serious injuries (armed incident)	Missions/5b0898e0-8423-5423-a615-4c153c17a400.mission	mixed:medical+police(SWAT)
+5e0ee2d2-1498-599f-a534-766b3ca7eebc	Gang shootout at a restaurant	patient	2	serious injuries (armed incident)	Missions/7a02cc5a-44cf-5e49-a4df-bcf0419995e2.mission	mixed:medical+police
+4e0ff6b6-5e0f-529b-bf05-765c55018c6e	Gas leak in a restaurant kitchen	patient	2	serious injuries (fire / accident)	Missions/9f8a8ee5-c67b-5cb3-9454-e2d4fb80dab1.mission	mixed:medical+fire+police
+99c89b2e-86f5-59ec-82ba-d0f3a09b0b0e	Gunman at a shopping centre	patient	2	serious injuries (armed incident)	Missions/33fbcf06-3bdd-552f-9f94-bbea5c9181fa.mission	mixed:medical+police(SWAT)
+87f95c1e-0c19-5640-bc69-68981e513b8b	Hostage taking at a petrol station	patient	2	serious injuries (armed incident)	Missions/3a3d5b39-c57d-5ca4-a3a4-7eb6dab130b7.mission	mixed:medical+police(SWAT)
+5102fe6e-e9dd-5cfe-b484-877ce6feaf4a	Hostage taking on a bus	patient	2	serious injuries (armed incident)	Missions/260ec752-37a0-582f-9d83-eb5cfdb94958.mission	mixed:medical+police(SWAT)
+cb0bc73a-68a6-55ab-abfa-959e05ec43b7	Knifepoint robbery at a late-night shop	patient	2	serious injuries (armed incident)	Missions/0c53acb0-a673-5ddb-af89-7d01e0e05deb.mission	mixed:medical+police
+006b6a22-3ba7-5734-97d0-d12f77fc8ad8	Man with a machete at a tram stop	patient	2	serious injuries (armed incident)	Missions/fd2cf201-a107-59b0-9dbf-9986ad76ce3a.mission	mixed:medical+police(SWAT)
+477262c6-cff5-562f-9973-a60c69edfe42	Mass food poisoning at a wedding	patient	2	serious injuries (fire / accident)	Missions/79b1edd1-1e3e-50e6-a7b7-1991f25ea8a9.mission	mixed:medical+police
+0b225544-88d6-5785-b0e0-cf3ceb04a759	Raid on illegal arms dealers	patient	2	serious injuries (armed incident)	Missions/4d004bd3-4df9-556f-ab78-a3408f805aae.mission	mixed:medical+police(SWAT)
+a8e2fa25-bf02-5fc2-94a5-95e22c854eba	Scaffolding collapse	patient	2	serious injuries (fire / accident)	Missions/1586e23f-afc5-5336-8fac-475f8c026498.mission	mixed:medical+fire
+57c0bde4-8ee5-5799-b34c-2cb6464c2ffa	Shootout at a parking lot	patient	2	serious injuries (armed incident)	Missions/62e67cff-8585-51d7-910a-bc6323255ca8.mission	mixed:medical+police
+ed79d7bf-a416-5072-b6e8-11ee77b22bdc	Shots fired at a night club	patient	2	serious injuries (armed incident)	Missions/ce38a8fc-378b-5e0a-8c56-0e56ccd0b3a4.mission	mixed:medical+police
+8daf3040-2ce2-5dde-bedc-6dc0546b4584	Sniper on a roof	patient	2	serious injuries (armed incident)	Missions/2aeb8554-eb11-573b-b22d-f2883c9c71a8.mission	mixed:medical+police(SWAT)
+ec0f43ce-4835-5fdf-90fe-cf8cc142b246	Trench collapse at a construction site	patient	2	serious injuries (fire / accident)	Missions/2d366f74-9f9e-540f-91ab-fc0f48b0eddc.mission	mixed:medical+fire+police
